@@ -1,33 +1,76 @@
 .about-us-container {
-    width: 1000px;
-    /* margin: 0 auto; */
-    /* padding: 20px; */
-    /* background-color: red; */
-    text-align: justify;
-  }
-  
+  /* Cambiamos el ancho fijo por un enfoque fluido */
+  width: 100%;
+  max-width: 1000px; 
+  margin: 0 auto; /* Centra el contenedor horizontalmente */
+  padding: 20px; /* Da un respiro al contenido para que no toque los bordes en móviles */
+  text-align: justify;
+}
+
+.about-us-heading {
+  font-size: 32px;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 20px;
+  text-align: center; /* Suele verse mejor centrado */
+}
+
+.about-us-description {
+  font-size: 18px;
+  color: #666;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.about-us-content {
+  font-size: 18px;
+  margin-bottom: 20px;
+  line-height: 1.6; /* Agregar interlineado mejora mucho la legibilidad de textos largos */
+  color: #444; 
+}
+
+.plant_logo_right {
+  text-align: right;
+}
+
+.plant_logo_left {
+  text-align: left;
+}
+
+/* =========================================
+   Media Queries para Responsividad 
+   ========================================= */
+
+/* Para Tablets (pantallas medianas) */
+@media screen and (max-width: 768px) {
   .about-us-heading {
-    font-size: 32px;
-    font-weight: bold;
-    color: #333;
-    margin-bottom: 20px;
-  }
-  
-  .about-us-description {
-    font-size: 18px;
-    color: #666;
-    margin-bottom: 30px;
-    text-align: center;
-  }
-  
-  .about-us-content {
-    font-size: 18px;
-    margin-bottom: 20px;
-  }
-  .plant_logo_right{
-    text-align: right;
+    font-size: 28px;
   }
 
-  .plant_logo_left{
-    text-align: left;
+  .about-us-description,
+  .about-us-content {
+    font-size: 16px; /* Reducimos ligeramente la letra */
   }
+
+  /* En pantallas más pequeñas, los logos o textos alineados a los lados suelen verse mejor centrados */
+  .plant_logo_right,
+  .plant_logo_left {
+    text-align: center;
+  }
+}
+
+/* Para Smartphones (pantallas pequeñas) */
+@media screen and (max-width: 480px) {
+  .about-us-container {
+    padding: 15px; /* Reducimos el padding para aprovechar más el espacio */
+  }
+
+  .about-us-heading {
+    font-size: 24px;
+  }
+  
+  .about-us-description,
+  .about-us-content {
+    text-align: left; /* En pantallas muy estrechas, el texto justificado puede crear espacios en blanco raros, es mejor a la izquierda */
+  }
+}
